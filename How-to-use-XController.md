@@ -1,5 +1,5 @@
 ## Before you start
-* Since the software uses the DMXP512 library, it is only compatible with ENTTEC DMX USB Pro and LanBox LCX
+* Since the software uses the [dmxP512 library](https://motscousus.com/stuff/2011-01_dmxP512/), it is only compatible with [ENTTEC DMX USB Pro](https://www.enttec.com/product/dmx-usb-interfaces/dmx-usb-pro-professional-1u-usb-to-dmx512-converter/) and [LanBox LCE](https://www.lanbox.com/products/LCEDataSheet.html)
 * Make sure you have the ENTTEC drivers installed
 
 ## Steps

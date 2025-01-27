@@ -1,3 +1,4 @@
+## Steps
 1. Launch XController
 2. Create [+] as many tracks as needed for your project
 3. Assign the desired track MIDI input [IN] and DMX output [OUT] for each track

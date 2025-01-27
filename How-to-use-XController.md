@@ -1,3 +1,7 @@
+## Before you start
+* Since the software uses the DMXP512 library, it is only compatible with ENTTEC DMX USB Pro and LanBox LCX
+* Make sure you have the ENTTEC drivers installed
+
 ## Steps
 1. Launch XController
 2. Create [+] as many tracks as needed for your project
